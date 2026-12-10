@@ -1,0 +1,11 @@
+:root { --fond:#14112b; --carte:#221d4a; --texte:#f4f1ff; --accent:#ffb703; --ok:#57e389; --ko:#ff6b6b; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, sans-serif; background:var(--fond); color:var(--texte); }
+header, main, footer { max-width: 900px; margin: 0 auto; padding: 16px; }
+h1 { margin: 0; color: var(--accent); }
+button { font:inherit; padding:8px 14px; border:0; border-radius:8px; background:var(--accent); color:#1b1530; cursor:pointer; font-weight:600; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+input, select { font:inherit; padding:8px; border-radius:8px; border:1px solid #4b4490; background:#1b1740; color:var(--texte); }
+.carte { background: var(--carte); border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+.erreur { color: var(--ko); font-size: .9rem; }
+label { display:block; margin-bottom: 10px; font-weight: 600; }
