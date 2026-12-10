@@ -9,3 +9,10 @@ input, select { font:inherit; padding:8px; border-radius:8px; border:1px solid #
 .carte { background: var(--carte); border-radius: 12px; padding: 16px; margin-bottom: 12px; }
 .erreur { color: var(--ko); font-size: .9rem; }
 label { display:block; margin-bottom: 10px; font-weight: 600; }
+
+/* Pixel Wall */
+.grille { display: grid; gap: 1px; width: max-content; background: #4b4490; border: 1px solid #4b4490; margin-bottom: 16px; }
+.pixel { width: 24px; height: 24px; }
+.palette { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.palette button { color: #1b1530; text-shadow: 0 0 2px #fff; }
+.palette .active { outline: 3px solid #fff; outline-offset: 2px; }

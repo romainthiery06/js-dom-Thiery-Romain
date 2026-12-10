@@ -1,14 +1,27 @@
 // Point d'entrée de votre borne. À vous de structurer : vous pouvez créer d'autres modules (etat.js, rendu.js...).
 import rendre from "./rendu.js";
+import { TAILLE } from "./donnees.js";
 
 // 1) L'ÉTAT : tout ce qu'il faut savoir pour dessiner l'écran. Un seul objet.
+
+// La grille : TAILLE lignes de TAILLE cases. Chaque case contient un NUMÉRO,
+// l'indice d'une couleur de la palette (0 = "Nuit" = case vide).
+const grille = [];
+for (let i = 0; i < TAILLE; i++) {
+  const ligne = [];
+  for (let j = 0; j < TAILLE; j++) {
+    ligne.push(0);
+  }
+  grille.push(ligne);
+}
+
 const etat = {
-  // à compléter selon votre thème
+  grille: grille,   // 16 × 16 numéros de couleur
+  couleur: 1,       // indice de la couleur choisie dans la palette (1 = "Or")
+  outil: "pinceau", // outil en cours : "pinceau" ou "gomme"
 };
 
 
+// 3) Les ACTIONS : elles modifient l'état, puis appellent rendre(etat).
 
-
-// 3) Les ACTIONS : elles modifient l'état, puis appellent rendre().
-
-rendre();
+rendre(etat);
