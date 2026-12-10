@@ -1,7 +1,7 @@
-# Val d’Arcade - [nom de votre borne]
+# Val d’Arcade - constelation
 
-Binôme : [Prénom NOM] et [Prénom NOM]
-Thème : [Quiz / Pixel Wall / Buvette / Blind Test]
+Binôme : Romain THIERY et Etienne DOLLA
+Thème : Pixel Wall
 Référence : JSD-B1-PROJET
 
 ## Lancer le projet
@@ -16,3 +16,6 @@ Ouvrir `index.html` avec Live Server (les modules ES l'exigent).
 ## Qui a fait quoi
 - [Prénom] : ...
 - [Prénom] : ...
+
+## Tirage
+Tirage de carte : 5
