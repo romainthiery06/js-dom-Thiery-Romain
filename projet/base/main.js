@@ -18,19 +18,25 @@ for (let i = 0; i < TAILLE; i++) {
 const etat = {
   grille: grille,   // 16 × 16 numéros de couleur
   couleur: 1,       // indice de la couleur choisie dans la palette (1 = "Or")
-  outil: "pinceau", // outil en cours : "pinceau" ou "gomme"
+  outil: "pinceau", // outil en cours : "pinceau", "gomme" ou "seau"
 };
 
 
 // 3) Les ACTIONS : elles modifient l'état, puis appellent rendre(etat).
 addEventListener("click", (e) => {
-  // --- Changer l'outil ---
-  if (e.target.matches("button")) {
+  //Changer la couleur
+  if (e.target.matches("[data-couleur]")) {
     etat.couleur = Number(e.target.dataset.couleur);
     rendre(etat);
   }
 
-  // --- Dessiner sur la grille ---
+  //Changer l'outil
+  if (e.target.matches("[data-outil]")) {
+    etat.outil = e.target.dataset.outil;
+    rendre(etat);
+  }
+
+  //Dessiner sur la grille
   if (e.target.matches(".pixel")) {
     const i = Number(e.target.dataset.ligne);
     const j = Number(e.target.dataset.colonne);

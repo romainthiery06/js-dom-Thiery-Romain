@@ -12,6 +12,12 @@ export const palette = [
   { nom: "Blanc",     couleur: "#f4f1ff" },
 ];
 
+export const outils = [
+  { id: "pinceau", nom: "pinceau"},
+  { id: "gomme", nom: "gomme"},
+  { id: "seau", nom: "seau" },
+];
+
 // Modèles 8 x 8 : chaque caractère est l'indice d'une couleur de la palette
 export const modeles = [
   { nom: "Note", lignes: ["00000000", "00011100", "00010100", "00010100", "01110100", "01110100", "00110000", "00000000"] },
