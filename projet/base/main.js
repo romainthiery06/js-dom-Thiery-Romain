@@ -1,6 +1,7 @@
 // Point d'entrée de votre borne. À vous de structurer : vous pouvez créer d'autres modules (etat.js, rendu.js...).
 import rendre from "./rendu.js";
 import { TAILLE } from "./donnees.js";
+import { remplir } from "./regles.js";
 
 // 1) L'ÉTAT : tout ce qu'il faut savoir pour dessiner l'écran. Un seul objet.
 
@@ -44,6 +45,8 @@ addEventListener("click", (e) => {
       etat.grille[i][j] = etat.couleur;
     } else if (etat.outil === "gomme") {
       etat.grille[i][j] = 0;
+    } else if (etat.outil === "seau"){
+      remplir(etat.grille, i, j, etat.couleur);
     }
     rendre(etat);
   }
