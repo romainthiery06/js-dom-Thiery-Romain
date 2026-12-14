@@ -23,5 +23,23 @@ const etat = {
 
 
 // 3) Les ACTIONS : elles modifient l'état, puis appellent rendre(etat).
+addEventListener("click", (e) => {
+  // --- Changer l'outil ---
+  if (e.target.matches("button")) {
+    etat.couleur = Number(e.target.dataset.couleur);
+    rendre(etat);
+  }
 
+  // --- Dessiner sur la grille ---
+  if (e.target.matches(".pixel")) {
+    const i = Number(e.target.dataset.ligne);
+    const j = Number(e.target.dataset.colonne);
+    if (etat.outil === "pinceau") {
+      etat.grille[i][j] = etat.couleur;
+    } else if (etat.outil === "gomme") {
+      etat.grille[i][j] = 0;
+    }
+    rendre(etat);
+  }
+});
 rendre(etat);
